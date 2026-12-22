@@ -1,0 +1,48 @@
+:root{--bg:#eef2f0;--card:#fff;--ink:#14213d;--mute:#5b6675;--line:#cfd8d4;--acc:#1f4fbf;--on:#fff;--ok:#17703f;--okbg:#e2f3e8;--no:#b3261e;--nobg:#fbe7e5;color-scheme:light}
+:root[data-theme=dark]{--bg:#0f141c;--card:#19212d;--ink:#e8edf5;--mute:#9aa6b8;--line:#303b4c;--acc:#8fb0ff;--on:#0f141c;--ok:#6fd39b;--okbg:#153426;--no:#ff9b93;--nobg:#40201f;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{font-size:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans Devanagari",sans-serif;line-height:1.55;padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+header{position:sticky;top:0;z-index:2;display:flex;gap:10px;align-items:center;background:var(--bg);padding:calc(10px + env(safe-area-inset-top)) 16px 10px}
+h1{font-size:1.3rem;margin:0}
+main{max-width:640px;margin:auto;padding:0 16px;display:flex;flex-direction:column;gap:10px}
+#msg{max-width:640px;margin:auto;padding:0 16px;color:var(--acc);min-height:1.2em}
+button,input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-width:0;max-width:100%}
+button{cursor:pointer}button:disabled{opacity:.5}
+textarea{width:100%;min-height:160px}
+.card,.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;overflow-wrap:anywhere}
+.stack{display:flex;flex-direction:column;gap:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.grow{flex:1}
+.tile{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;width:100%}
+.tile b{display:block;font-size:1.1rem}
+.mute{color:var(--mute);font-size:.9rem}
+.on{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.ctx{white-space:pre-wrap;max-height:220px;overflow:auto;border-bottom:1px dashed var(--line);padding-bottom:10px;margin-bottom:10px}
+.q{font-weight:700;white-space:pre-wrap}
+.opt{display:flex;gap:10px;width:100%;text-align:left;margin-top:8px}
+.opt b{flex:none;width:28px;height:28px;border:2px solid var(--acc);border-radius:50%;display:grid;place-items:center;font-size:.85rem}
+.ok{background:var(--okbg);border-color:var(--ok)}.no{background:var(--nobg);border-color:var(--no)}.sel{border:2px solid var(--acc)}
+.big{font-size:2.4rem;font-weight:700}
+label.set{display:flex;justify-content:space-between;gap:12px;align-items:center}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}
+nav{position:fixed;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{border:0;border-radius:0;font-size:.8rem;color:var(--mute);background:none}
+nav i{display:block;font-style:normal;font-size:1.4rem;line-height:1.2}
+nav button.active{color:var(--acc);font-weight:700}
+
+/* kitab card: photo baayein, naam daayein */
+header{background:var(--acc);color:var(--on);margin-bottom:6px}
+header button{background:transparent;color:inherit;border-color:currentColor}
+.book,.hero{display:flex;gap:14px;align-items:stretch;width:100%;text-align:left;padding:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 8px #0000001a}
+.cover{width:96px;height:128px;flex:none;object-fit:cover;border-radius:10px;align-self:center}
+.cover.blank{display:flex;align-items:center;justify-content:center;text-align:center;padding:6px;overflow:hidden;background:linear-gradient(160deg,#1f4fbf,#0f2b73);color:#fff;font-weight:700}
+.info{display:flex;flex-direction:column;justify-content:center;gap:4px;min-width:0;overflow-wrap:anywhere}
+.info strong{font-size:1.2rem;line-height:1.35}
+.badge{align-self:flex-start;font-size:.75rem;padding:2px 10px;border-radius:99px;background:var(--okbg);color:var(--ok)}
+.badge.paid{background:var(--nobg);color:var(--no)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:160px;border:0;border-radius:18px;color:#fff;text-align:center;box-shadow:0 3px 10px #00000026}
+.box i{font-style:normal;font-size:2.4rem}.box strong{font-size:1.15rem}.box span{font-size:.82rem}
+.c1{background:#1f4fbf}.c2{background:#17703f}.c3{background:#8a4b0f}.c4{background:#8e2a6b}
+.box.wide{grid-column:1/-1;min-height:120px}
+.c5{background:#0e6b75}
